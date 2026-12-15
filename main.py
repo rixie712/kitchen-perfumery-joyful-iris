@@ -1,6 +1,6 @@
 import os
 
-# Original inspired-by kitchen perfume, first draft: grams total exactly 10 g.
+# Original inspired-by kitchen perfume, revised: grams total exactly 10 g.
 ENTRY = """Joyful Iris, an original inspired-by blend (not the proprietary formula), 10 g concentrate:
 Top: 1.2 g blackcurrant accord, 1.0 g pear accord.
 Heart: 2.2 g iris, 1.4 g jasmine, 1.2 g orange blossom.
